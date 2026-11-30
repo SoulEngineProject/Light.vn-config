@@ -48,10 +48,10 @@
     <val lang="kor">스크립트 행을 클릭하면 화면에 반영됩니다.</val>
   </EString>
   <EString nkey="PreviewMsg_InsideFunction">
-    <val lang="jap">{}({}) の中：引数は呼び出しの外では値がありません</val>
-    <val lang="eng">Inside {}({}): parameters have no value outside a call</val>
+    <val lang="jap">{}({}) の中：引数は呼び出し時に渡されるため、ここでは値がありません</val>
+    <val lang="eng">Inside {}({}): parameters come from a call, so they have no value here</val>
     <val lang="zhc">{}({}) 内部：参数在调用之外没有值</val>
-    <val lang="kor">{}({}) 내부: 매개변수는 호출 밖에서는 값이 없습니다</val>
+    <val lang="kor">{}({}) 내부: 매개변수는 호출 시 전달되므로 여기서는 값이 없습니다</val>
   </EString>
   <EString nkey="PreviewMsg_NoPreview">
     <val lang="jap">リアルタイムプレビュー解除中です。</val>
@@ -973,18 +973,12 @@
     <val lang="zhc">读取补丁文件</val>
   </EString>
   <EString nkey="StartBarAtStartupCheck">
-    <val lang="jap">起動するたびに初回バーを表示</val>
-    <val lang="eng">Show the first-launch bar at every launch</val>
+    <val lang="jap">起動時にスタートバーを表示</val>
+    <val lang="eng">Show the start bar at launch</val>
     <val lang="zhc">每次启动时显示首次启动栏</val>
-    <val lang="kor">실행할 때마다 첫 실행 바 표시</val>
+    <val lang="kor">실행 시 시작 바 표시</val>
   </EString>
-  <EString nkey="StartBarWhatsNewCheck">
-    <val lang="jap">アップデート後に新機能を知らせる</val>
-    <val lang="eng">Tell me what's new after an update</val>
-    <val lang="zhc">更新后告诉我新内容</val>
-    <val lang="kor">업데이트 후 새로운 기능 알림</val>
-  </EString>
-  <!--the first-launch bar over the code editor, and an empty script's placeholder ({}: Help › Command Reference, in the menu's words)-->
+  <!--the start bar over the code editor, and an empty script's placeholder ({}: Help › Command Reference, in the menu's words)-->
   <EString nkey="start_bar_question">
     <val lang="jap">コマンドリファレンスを開きますか？</val>
     <val lang="eng">Open the command reference?</val>
@@ -1074,15 +1068,15 @@
     <val lang="zhc">… 运行中</val>
   </EString>
   <EString nkey="lvn_interop_script_ended_before_files">
-    <val lang="jap">✗ ファイルの読み込み前にスクリプトが終了しました</val>
-    <val lang="eng">✗ its script ended before its files loaded</val>
-    <val lang="kor">✗ 파일을 읽기 전에 스크립트가 종료되었습니다</val>
+    <val lang="jap">✗ コマンドのファイルを読み込む前にスクリプトが終了しました</val>
+    <val lang="eng">✗ the script ended before the command's files loaded</val>
+    <val lang="kor">✗ 명령어의 파일을 읽기 전에 스크립트가 종료되었습니다</val>
     <val lang="zhc">✗ 文件加载完成前脚本已结束</val>
   </EString>
   <EString nkey="lvn_interop_not_finished">
-    <val lang="jap">✗ 終わる前にロードで置き換えられました</val>
-    <val lang="eng">✗ a load replaced it before it finished</val>
-    <val lang="kor">✗ 끝나기 전에 로드로 대체되었습니다</val>
+    <val lang="jap">✗ コマンドが終わる前にロードでゲームの状態が置き換えられました</val>
+    <val lang="eng">✗ a load replaced the game state before the command finished</val>
+    <val lang="kor">✗ 명령어가 끝나기 전에 로드로 게임 상태가 바뀌었습니다</val>
     <val lang="zhc">✗ 完成前已被读取替换</val>
   </EString>
   <EString nkey="lvn_interop_not_running">
@@ -1106,8 +1100,8 @@
       请重新发送</val>
   </EString>
   <EString nkey="lvn_interop_paused_script_ended">
-    <val lang="jap">✗ 一時停止したスクリプトは終了しています</val>
-    <val lang="eng">✗ the script it paused in has ended</val>
+    <val lang="jap">✗ 一時停止したスクリプトが終了しています</val>
+    <val lang="eng">✗ the script the game paused in has ended</val>
     <val lang="kor">✗ 일시 정지한 스크립트가 종료되었습니다</val>
     <val lang="zhc">✗ 暂停所在的脚本已结束</val>
   </EString>
@@ -1120,7 +1114,7 @@
   <EString nkey="lvn_interop_script_lock">
     <val lang="jap">
       ✗ unique_script_lock を保持しているスクリプトがあります
-      実行されませんでした: そのスクリプトが解放してから送り直してください</val>
+      実行されませんでした: 該当スクリプトが解放してから送り直してください</val>
     <val lang="eng">
       ✗ a script holds unique_script_lock
       the line didn't run: send it again once that script releases it</val>
@@ -1534,7 +1528,7 @@
     <val lang="kor">따라가기</val>
   </EString>
   <EString nkey="btn_follow_execution_tip">
-    <val lang="jap">再生中に実行中の行を追う: そのスクリプトのタブを開き、行までスクロールする</val>
+    <val lang="jap">再生中に実行中の行を追う: 該当スクリプトのタブを開き、行までスクロールする</val>
     <val lang="eng">Follow the running line in play: opens its script's tab and scrolls to the line</val>
     <val lang="kor">플레이 중 실행 중인 줄을 따라감: 그 스크립트의 탭을 열고 줄로 스크롤</val>
   </EString>
@@ -1574,9 +1568,9 @@
     <val lang="kor">줄 시간</val>
   </EString>
   <EString nkey="spin_line_time_tip">
-    <val lang="jap">再生中、各行をこの時間だけ止める (0でオフ)。クリックなどの入力待ちは止めない。手放しで進めるならオートモード</val>
-    <val lang="eng">In play, each line is held this long (0 is off). Waits for input, such as a click, aren't held. For hands-free play, use auto mode</val>
-    <val lang="kor">플레이 중 각 줄을 이 시간만큼 멈춤 (0은 끔). 클릭 같은 입력 대기는 멈추지 않음. 손을 떼고 진행하려면 오토 모드</val>
+    <val lang="jap">再生中、各行を最低この時間止める (0でオフ)。クリックなどの入力待ちはそのまま動作。クリックまで自動で行いたい場合は、オートモード</val>
+    <val lang="eng">In play, each line is held at least this long (0 is off). Waits for input, such as a click, work as usual. To have clicks advance too, use auto mode</val>
+    <val lang="kor">플레이 중 각 줄을 적어도 이 시간만큼 멈춤 (0은 끔). 클릭 같은 입력 대기는 그대로. 클릭 포함 자동 진행하려면 오토 모드</val>
   </EString>
   <EString nkey="action_toggle_breakpoint">
     <val lang="jap">ブレークポイントの切り替え</val>
@@ -1880,6 +1874,53 @@
     <val lang="jap">素材が見つかりません</val>
     <val lang="eng">asset not found</val>
     <val lang="kor">리소스를 찾을 수 없음</val>
+  </EString>
+
+  <!--[script editor: escapes in shown text, on hover]-->
+  <EString nkey="escapeHover_n">
+    <val lang="jap">\n：改行します</val>
+    <val lang="eng">\n: starts a new line</val>
+    <val lang="kor">\n: 줄을 바꿉니다</val>
+  </EString>
+  <EString nkey="escapeHover_s">
+    <val lang="jap">\s：スペース（行頭にも対応）</val>
+    <val lang="eng">\s: a space, applied even at the start of a line</val>
+    <val lang="kor">\s: 공백 (줄 처음에도 적용)</val>
+  </EString>
+  <EString nkey="escapeHover_w">
+    <val lang="jap">\w：クリックを待ってから進みます</val>
+    <val lang="eng">\w: waits for a click, then goes on</val>
+    <val lang="kor">\w: 클릭을 기다린 뒤 진행합니다</val>
+  </EString>
+  <EString nkey="escapeHover_c">
+    <val lang="jap">\c：textAutoWait に関わらず、待機しない</val>
+    <val lang="eng">\c: doesn't wait after this line, whatever textAutoWait is</val>
+    <val lang="kor">\c: textAutoWait와 관계없이 대기 하지 않음</val>
+  </EString>
+  <EString nkey="escapeHover_backslash">
+    <val lang="jap">\\：\ を表示します</val>
+    <val lang="eng">\\: shows \</val>
+    <val lang="kor">\\: \를 표시합니다</val>
+  </EString>
+  <EString nkey="escapeHover_quote">
+    <val lang="jap">\"：" を表示します</val>
+    <val lang="eng">\": shows "</val>
+    <val lang="kor">\": "를 표시합니다</val>
+  </EString>
+  <EString nkey="escapeHover_open">
+    <val lang="jap">\&lt;：&lt; を表示（タグにはなりません）</val>
+    <val lang="eng">\&lt;: shows &lt;, not a tag</val>
+    <val lang="kor">\&lt;: &lt;를 표시 (태그가 아닙니다)</val>
+  </EString>
+  <EString nkey="escapeHover_close">
+    <val lang="jap">\&gt;：&gt; を表示（タグの終わりにはなりません）</val>
+    <val lang="eng">\&gt;: shows &gt;, not a tag's end</val>
+    <val lang="kor">\&gt;: &gt;를 표시 (태그의 끝이 아닙니다)</val>
+  </EString>
+  <EString nkey="escapeHover_string_quote">
+    <val lang="jap">\"：文字列の中の " です（文字列はここで終わりません）</val>
+    <val lang="eng">\": a " inside the string, not its end</val>
+    <val lang="kor">\": 문자열 안의 "입니다 (문자열이 여기서 끝나지 않습니다)</val>
   </EString>
 
 </Strings>

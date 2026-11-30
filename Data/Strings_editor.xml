@@ -356,7 +356,7 @@
   </EString>
   <EString nkey="action_testplay_pause">
     <val lang="jap">一時停止</val>
-    <val lang="eng">Pause Test Play</val>
+    <val lang="eng">Pause</val>
     <val lang="zhc">暂停</val>
     <val lang="kor">일시정지</val>
   </EString>

@@ -117,11 +117,6 @@
         <val lang="zhc" value="3D视图"/>
         <val lang="kor" value="3D시점"/>
       </option>
-      <option name="noSave">
-        <val lang="jap" value="セーブ無視"/>
-        <val lang="zhc" value="忽略保存"/>
-        <val lang="kor" value="세이브무시"/>
-      </option>
       <option name="none">
         <val lang="jap" value="無"/>
         <val lang="zhc" value="无"/>
@@ -197,41 +192,6 @@
         <val lang="zhc" value="忽略透明"/>
         <val lang="kor" value="투명무시"/>
       </option>
-      <option name="reset">
-        <val lang="jap" value="初期化"/>
-        <val lang="zhc" value="重置"/>
-        <val lang="kor" value="초기화"/>
-      </option>
-      <option name="curYear">
-        <val lang="jap" value="現在年"/>
-        <val lang="zhc" value="当前年"/>
-        <val lang="kor" value="현재연도"/>
-      </option>
-      <option name="curMonth">
-        <val lang="jap" value="現在月"/>
-        <val lang="zhc" value="当前月"/>
-        <val lang="kor" value="현재월"/>
-      </option>
-      <option name="curDay">
-        <val lang="jap" value="現在日"/>
-        <val lang="zhc" value="当前日"/>
-        <val lang="kor" value="현재일"/>
-      </option>
-      <option name="curHour">
-        <val lang="jap" value="現在時"/>
-        <val lang="zhc" value="当前时"/>
-        <val lang="kor" value="현재시"/>
-      </option>
-      <option name="curMin">
-        <val lang="jap" value="現在分"/>
-        <val lang="zhc" value="当前分"/>
-        <val lang="kor" value="현재분"/>
-      </option>
-      <option name="curSec">
-        <val lang="jap" value="現在秒"/>
-        <val lang="zhc" value="当前秒"/>
-        <val lang="kor" value="현재초"/>
-      </option>
       <option name="followSystem">
         <val lang="jap" value="設定反映"/>
         <val lang="zhc" value="跟随系统"/>
@@ -241,11 +201,6 @@
         <val lang="jap" value="オート設定反映"/>
         <val lang="zhc" value="自动跟随系统"/>
         <val lang="kor" value="자동설정적용"/>
-      </option>
-      <option name="show">
-        <val lang="jap" value="表示"/>
-        <val lang="zhc" value="显示"/>
-        <val lang="kor" value="표시"/>
       </option>
       <option name="forever">
         <val lang="jap" value="永久"/>
@@ -266,16 +221,6 @@
         <val lang="jap" value="同階層画面領域"/>
         <val lang="zhc" value="同层级屏幕区域"/>
         <val lang="kor" value="동일계층화면영역"/>
-      </option>
-      <option name="skipNormal">
-        <val lang="jap" value="通常スキップ"/>
-        <val lang="zhc" value="正常跳过"/>
-        <val lang="kor" value="일반스킵"/>
-      </option>
-      <option name="skipReadContinue">
-        <val lang="jap" value="続行時スキップ"/>
-        <val lang="zhc" value="继续时跳过"/>
-        <val lang="kor" value="계속시스킵"/>
       </option>
       <option name="skipNone">
         <val lang="jap" value="スキップ禁止"/>
@@ -330,11 +275,6 @@
         <val lang="jap" value="超過無視"/>
         <val lang="zhc" value="忽略溢出"/>
         <val lang="kor" value="넘침무시"/>
-      </option>
-      <option name="async">
-        <val lang="jap" value="非同期"/>
-        <val lang="zhc" value="异步"/>
-        <val lang="kor" value="비동기"/>
       </option>
       <option name="cacheLight">
         <val lang="jap" value="軽量積載"/>
